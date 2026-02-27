@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(162, 216, 230);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: auto;
+}
+h1 {
+    color: rgb(3, 123, 153);
+    font-family: Arial, Helvetica, sans-serif;
+}
+h3 {
+    color: rgb(9, 161, 199);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.back {
+    background-color: rgba(255, 255, 255, 0.8);
+    width: 500px;
+    height: 400px;
+    border-radius: 20px;
+    margin-top: 50px;
+    margin: auto;
+    text-align: center;
+    margin: auto;
+    margin-top: 200px;
+    padding-top: 30px;
+}
